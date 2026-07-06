@@ -1,0 +1,17 @@
+
+> temp-site@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.214:3000
+- Environments: .env
+✓ Ready in 446ms
+Error: An IO error occurred while attempting to create and acquire the lockfile
+    at ignore-listed frames {
+  [cause]: Error: 拒绝访问。 (os error 5)
+      at ignore-listed frames {
+    code: 'GenericFailure'
+  }
+}
+[?25h
